@@ -1,0 +1,286 @@
+{
+  "generatedAtUtc": "2026-08-19T16:55:02.379Z",
+  "against": "screenshots_2026-08-19_15-36",
+  "results": [
+    {
+      "key": "desktop_light_default/dashboard",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.21,
+      "diffCount": 2663,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/dashboard.png",
+      "diffFile": "diff/desktop_light_default/dashboard.png"
+    },
+    {
+      "key": "desktop_light_default/agents",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 7.77,
+      "diffCount": 100687,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/agents.png",
+      "diffFile": "diff/desktop_light_default/agents.png"
+    },
+    {
+      "key": "desktop_light_default/workflows",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.21,
+      "diffCount": 2682,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/workflows.png",
+      "diffFile": "diff/desktop_light_default/workflows.png"
+    },
+    {
+      "key": "desktop_light_default/collaboration",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.25,
+      "diffCount": 3182,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/collaboration.png",
+      "diffFile": "diff/desktop_light_default/collaboration.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 5.59,
+      "diffCount": 72389,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr.png",
+      "diffFile": "diff/desktop_light_default/crm-hr.png"
+    },
+    {
+      "key": "desktop_light_default/crm-agents",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 5.64,
+      "diffCount": 73075,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-agents.png",
+      "diffFile": "diff/desktop_light_default/crm-agents.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr-assignments",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 3.77,
+      "diffCount": 48837,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr-assignments.png",
+      "diffFile": "diff/desktop_light_default/crm-hr-assignments.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr-crm",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 2.44,
+      "diffCount": 31583,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr-crm.png",
+      "diffFile": "diff/desktop_light_default/crm-hr-crm.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr-directory",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 4.39,
+      "diffCount": 56949,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr-directory.png",
+      "diffFile": "diff/desktop_light_default/crm-hr-directory.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr-recruiting",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 2.89,
+      "diffCount": 37481,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr-recruiting.png",
+      "diffFile": "diff/desktop_light_default/crm-hr-recruiting.png"
+    },
+    {
+      "key": "desktop_light_default/crm-hr-workforce",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 2.82,
+      "diffCount": 36606,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/crm-hr-workforce.png",
+      "diffFile": "diff/desktop_light_default/crm-hr-workforce.png"
+    },
+    {
+      "key": "desktop_light_default/dashboard",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.21,
+      "diffCount": 2663,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/dashboard.png",
+      "diffFile": "diff/desktop_light_default/dashboard.png"
+    },
+    {
+      "key": "desktop_light_default/error",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.17,
+      "diffCount": 2144,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/error.png",
+      "diffFile": "diff/desktop_light_default/error.png"
+    },
+    {
+      "key": "desktop_light_default/memory",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.82,
+      "diffCount": 10686,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/memory.png",
+      "diffFile": "diff/desktop_light_default/memory.png"
+    },
+    {
+      "key": "desktop_light_default/notfound",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.17,
+      "diffCount": 2144,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/notfound.png",
+      "diffFile": "diff/desktop_light_default/notfound.png"
+    },
+    {
+      "key": "desktop_light_default/plugins",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.54,
+      "diffCount": 7050,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/plugins.png",
+      "diffFile": "diff/desktop_light_default/plugins.png"
+    },
+    {
+      "key": "desktop_light_default/processes",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 3.42,
+      "diffCount": 44277,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/processes.png",
+      "diffFile": "diff/desktop_light_default/processes.png"
+    },
+    {
+      "key": "desktop_light_default/live-processes",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.48,
+      "diffCount": 6239,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/live-processes.png",
+      "diffFile": "diff/desktop_light_default/live-processes.png"
+    },
+    {
+      "key": "desktop_light_default/projects",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 1.23,
+      "diffCount": 15995,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/projects.png",
+      "diffFile": "diff/desktop_light_default/projects.png"
+    },
+    {
+      "key": "desktop_light_default/project-calendar",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.29,
+      "diffCount": 3821,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/project-calendar.png",
+      "diffFile": "diff/desktop_light_default/project-calendar.png"
+    },
+    {
+      "key": "desktop_light_default/project-processes",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 3.42,
+      "diffCount": 44278,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/project-processes.png",
+      "diffFile": "diff/desktop_light_default/project-processes.png"
+    },
+    {
+      "key": "desktop_light_default/live-processes",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.48,
+      "diffCount": 6239,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/live-processes.png",
+      "diffFile": "diff/desktop_light_default/live-processes.png"
+    },
+    {
+      "key": "desktop_light_default/project-structure",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.54,
+      "diffCount": 6940,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/project-structure.png",
+      "diffFile": "diff/desktop_light_default/project-structure.png"
+    },
+    {
+      "key": "desktop_light_default/prompt-gallery",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.14,
+      "diffCount": 7417,
+      "totalPixels": 5346720,
+      "baselineFile": "baseline/desktop_light_default/prompt-gallery.png",
+      "diffFile": "diff/desktop_light_default/prompt-gallery.png"
+    },
+    {
+      "key": "desktop_light_default/resources",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.32,
+      "diffCount": 4162,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/resources.png",
+      "diffFile": "diff/desktop_light_default/resources.png"
+    },
+    {
+      "key": "desktop_light_default/scheduler",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.2,
+      "diffCount": 2594,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/scheduler.png",
+      "diffFile": "diff/desktop_light_default/scheduler.png"
+    },
+    {
+      "key": "desktop_light_default/settings",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 3.76,
+      "diffCount": 48758,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/settings.png",
+      "diffFile": "diff/desktop_light_default/settings.png"
+    },
+    {
+      "key": "desktop_light_default/test-lab",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 2.32,
+      "diffCount": 30030,
+      "totalPixels": 1296000,
+      "baselineFile": "baseline/desktop_light_default/test-lab.png",
+      "diffFile": "diff/desktop_light_default/test-lab.png"
+    }
+  ]
+}
